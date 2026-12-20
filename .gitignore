@@ -13,3 +13,5 @@ check.py
 download.ashx*
 push.sh
 _apply_fixes.py
+
+AGENTS.md
